@@ -1,0 +1,28 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,garage cleanout Hingham MA,Existing CSV (row 42),High,Yes
+Supporting,garage cleanout Hull MA,Existing CSV (row 41),High,Yes (linked area)
+Supporting,garage cleanout service South Shore MA,service_keywords.csv (row 14),Low competition,Yes
+Supporting,junk removal Hingham MA,Existing CSV (row 5),Extremely High,Yes
+Supporting,house cleanout Hingham MA,Existing CSV (derived from row 38 pattern),Extremely High,Yes
+Supporting,property cleanout Hingham MA,Existing CSV (derived from row 82/83 pattern),Extremely High,Yes
+Supporting,scrap metal removal,service_keywords.csv (row 64),Low-Medium,Yes
+Supporting,yard waste removal Hingham MA,Existing CSV (derived from row 63 pattern),High,Mentioned
+Long-tail,garage cleanout cost Hingham MA,New (generated),High,Yes (FAQ)
+Long-tail,how much does a garage cleanout cost,New (generated),High,Yes (FAQ)
+Long-tail,garage junk removal Hingham MA,New (generated),High,Yes
+Long-tail,garage decluttering South Shore MA,New (generated),Medium,Yes
+Long-tail,old paint and chemical disposal garage MA,New (generated),Medium,Yes
+Long-tail,same day garage cleanout South Shore MA,New (generated),High,Implied
+Long-tail,garage cleanout before selling house,New (generated),Medium,Yes
+Question,how long does a garage cleanout take,New (generated),High,Yes (FAQ)
+Question,do you remove paint oil and chemicals from a garage,New (generated),High,Yes (FAQ)
+Question,do I need a dumpster to clean out my garage,New (generated),High,Yes (FAQ)
+Question,what happens to items after a garage cleanout,New (generated),Medium,Yes (FAQ)
+Cross-link,basement cleanout Cohasset MA,Published post,High,Linked (related guide)
+Cross-link,estate cleanout Hull MA,Existing CSV (row 31),Extremely High,Mentioned (related service)
+Cross-link,shed removal Hull MA,Existing CSV (row 66),Extremely High,Mentioned (related service)
+Cross-link,appliance removal Cohasset MA,Existing CSV (row 54),Extremely High,Mentioned (related service)
+Next Post Idea,estate cleanout Cohasset MA (dedicated post),New (generated),Extremely High,No - future post
+Next Post Idea,shed removal vs demolition South Shore MA,service_keywords.csv (rows 52-54),Low,No - future post
+Next Post Idea,appliance removal Hull MA,Existing CSV (row 53),Extremely High,No - future post
+Next Post Idea,how junk removal pricing actually works (placeholder card topic),blog.html placeholder,Extremely High,Yes - published as junk-removal-pricing-south-shore-ma.html

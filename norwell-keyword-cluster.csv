@@ -1,0 +1,11 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Norwell MA,Existing CSV (row 3),Extremely High,Yes (junk-removal-norwell-ma.html)
+Primary,dumpster rental Norwell MA,Existing CSV (row 18),Extremely High,Yes (dumpster-rental-norwell-ma.html)
+Supporting,estate cleanout Norwell MA,Existing CSV (row 33),Extremely High,Mentioned
+Long-tail,Norwell transfer station sticker cost,New (generated — verified real facility/fee),High,Yes
+Long-tail,Norwell transfer station hours,New (generated — verified),Medium,Yes (FAQ)
+Question,does Norwell have a transfer station,New (generated — verified via townofnorwell.net),High,Yes (FAQ)
+Question,how much does junk removal cost in Norwell,New (generated),High,Yes (FAQ)
+Cross-link,hazardous waste removal Norwell MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Norwell MA (dedicated post),Existing CSV (row 33),Extremely High,No - future post

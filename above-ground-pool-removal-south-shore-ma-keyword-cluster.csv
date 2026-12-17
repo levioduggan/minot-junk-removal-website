@@ -1,0 +1,22 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,above ground pool removal South Shore MA,service_keywords.csv (row 58),Transactional,Yes
+Supporting,above ground pool removal service,service_keywords.csv (row 58 base keyword),Transactional,Yes
+Supporting,hot tub removal service,service_keywords.csv (row 51) / dumpster_dudes_seo_keywords.csv (rows 68-69),High,Linked via related services
+Supporting,shed demolition and removal South Shore MA,service_keywords.csv (rows 53-54),High,Linked via shed vs. deck demolition post
+Supporting,junk removal pricing South Shore MA,Existing post (used-keywords.md),High,Linked via pricing post
+Long-tail,above ground pool removal cost,New (generated),High,Yes
+Long-tail,how much does it cost to remove an above ground pool,New (generated),High,Yes (FAQ)
+Long-tail,above ground pool teardown South Shore MA,New (generated),Medium,Yes
+Long-tail,pool liner disposal Massachusetts,New (generated),Medium,Yes
+Long-tail,scrap metal pool frame recycling,New (generated),Low-Medium,Yes
+Long-tail,draining pool water storm drain Massachusetts,New (generated),Medium,Yes
+Long-tail,remove above ground pool before selling house,New (generated),Medium,Yes
+Question,how long does above ground pool removal take,New (generated),High,Yes (FAQ)
+Question,can I drain my pool into the storm drain,New (generated),Medium,Yes (FAQ)
+Question,do I need a permit to remove a pool in Massachusetts,New (generated),Medium,Yes (FAQ)
+Question,is a pool an attractive nuisance for homeowners insurance,New (generated),Low-Medium,Yes (FAQ)
+Cross-link,dumpster rental South Shore MA,service_keywords.csv (row 1 category),High,Linked via Services
+Next Post Idea,in ground pool removal cost South Shore MA,New (generated) - natural follow-up to this post; not in either CSV,Transactional,No
+Next Post Idea,playset removal service South Shore MA,service_keywords.csv (row 56),Transactional,No
+Next Post Idea,swing set removal service South Shore MA,service_keywords.csv (row 57),Transactional,No
+Next Post Idea,fence removal service South Shore MA,service_keywords.csv (row 55),Transactional,No

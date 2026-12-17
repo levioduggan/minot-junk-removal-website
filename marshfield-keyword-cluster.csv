@@ -1,0 +1,11 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Marshfield MA,Existing CSV (row 8),Extremely High,Yes (junk-removal-marshfield-ma.html)
+Primary,dumpster rental Marshfield MA,Existing CSV (row 22),Extremely High,Yes (dumpster-rental-marshfield-ma.html)
+Supporting,estate cleanout Marshfield MA,Existing CSV (row 36),Extremely High,Mentioned
+Long-tail,Marshfield transfer station bulk item limit,New (generated — verified real facility rule),High,Yes
+Long-tail,Marshfield transfer station sticker cost,New (generated — verified),Medium,Yes
+Question,how many bulk items can I bring to the Marshfield transfer station,New (generated — verified via marshfield-ma.gov),High,Yes (FAQ)
+Question,how much does junk removal cost in Marshfield,New (generated),High,Yes (FAQ)
+Cross-link,hazardous waste removal Marshfield MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Marshfield MA (dedicated post),Existing CSV (row 36),Extremely High,No - future post

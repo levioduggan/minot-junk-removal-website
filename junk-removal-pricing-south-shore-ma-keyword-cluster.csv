@@ -1,0 +1,24 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal pricing South Shore MA,New (generated - user-specified topic),High,Yes
+Supporting,how much does junk removal cost,New (generated),Extremely High,Yes
+Supporting,junk removal cost per cubic yard,New (generated),High,Yes
+Supporting,junk removal services South Shore MA,service_keywords.csv (row 1),Transactional,Linked (related page)
+Supporting,affordable junk removal South Shore MA,Existing CSV (row 74),Extremely High,Mentioned
+Supporting,same day junk removal South Shore MA,Existing CSV (row 72),Extremely High,Mentioned
+Long-tail,how junk removal pricing works,New (generated),High,Yes
+Long-tail,junk removal cost by load size,New (generated),Medium,Yes
+Long-tail,why does junk removal cost more for some items,New (generated),Medium,Yes
+Long-tail,junk removal stairs surcharge,New (generated),Medium,Yes
+Long-tail,does junk removal charge by weight or volume,New (generated),High,Yes (FAQ)
+Question,how much does junk removal cost per cubic yard,New (generated),High,Yes (FAQ)
+Question,do you charge extra for stairs or basements,New (generated),High,Yes (FAQ)
+Question,why do some items cost more to remove,New (generated),Medium,Yes (FAQ)
+Question,is there a minimum charge for junk removal,New (generated),Medium,Yes (FAQ)
+Question,do you charge a flat rate or by volume,New (generated),High,Yes (FAQ)
+Cross-link,basement cleanout Cohasset MA,Published post,High,Linked (related guide)
+Cross-link,garage cleanout Hingham MA,Published post,High,Linked (related guide)
+Cross-link,appliance removal Cohasset MA,Existing CSV (row 54),Extremely High,Mentioned (recycling fee example)
+Cross-link,mattress removal Hull MA,Existing CSV (row 51),Extremely High,Mentioned (recycling fee example)
+Next Post Idea,estate cleanout Cohasset MA (dedicated post),New (generated),Extremely High,No - future post
+Next Post Idea,5 signs it's time to call a junk removal service (placeholder card topic),blog.html placeholder,High,No - future post
+Next Post Idea,where does your junk actually go (placeholder card topic - donate/recycle/landfill breakdown),blog.html placeholder,Medium,No - future post

@@ -1,0 +1,11 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Scituate MA,Existing CSV (row 4),Extremely High,Yes (junk-removal-scituate-ma.html)
+Primary,dumpster rental Scituate MA,Existing CSV (row 19),Extremely High,Yes (dumpster-rental-scituate-ma.html)
+Supporting,estate cleanout Scituate MA,Existing CSV (row 35),Extremely High,Mentioned
+Long-tail,Scituate transfer station sticker cost,New (generated — verified real facility/fee),High,Yes
+Long-tail,Scituate transfer station hours,New (generated — verified),Medium,Yes (FAQ)
+Question,does Scituate have a transfer station,New (generated — verified),High,Yes (FAQ)
+Question,how much does junk removal cost in Scituate,New (generated),High,Yes (FAQ)
+Cross-link,hazardous waste removal Scituate MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Scituate MA (dedicated post),Existing CSV (row 35),Extremely High,No - future post

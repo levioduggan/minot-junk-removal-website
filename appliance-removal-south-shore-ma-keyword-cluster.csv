@@ -1,0 +1,23 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,appliance removal service South Shore MA,service_keywords.csv (row 38),Transactional,Yes
+Supporting,refrigerator removal service South Shore MA,service_keywords.csv (row 39),Transactional,Yes
+Supporting,washer and dryer removal South Shore MA,service_keywords.csv (row 40),Transactional,Yes
+Supporting,dishwasher removal service South Shore MA,service_keywords.csv (row 41),Transactional,Yes
+Supporting,stove removal service South Shore MA,service_keywords.csv (row 42),Transactional,Yes
+Supporting,freezer removal service South Shore MA,service_keywords.csv (row 43),Transactional,Yes
+Supporting,air conditioner removal South Shore MA,service_keywords.csv (row 44),Transactional,Yes
+Long-tail,how much does appliance removal cost,New (generated),High,Yes (FAQ + cost section)
+Long-tail,refrigerator Freon removal requirements,New (generated),Medium,Yes
+Long-tail,can you put a refrigerator in a dumpster,New (generated),Medium,Yes (FAQ)
+Long-tail,appliance removal South Shore MA pricing,New (generated),High,Yes
+Question,do appliances need to be disconnected before pickup,New (generated),Medium,Yes (FAQ)
+Question,will my town pick up an old refrigerator curbside,New (generated),Medium,Yes (FAQ)
+Question,what happens to appliances after pickup,New (generated),Medium,Yes (FAQ)
+Cross-link,garage cleanout service South Shore MA,Existing CSV (dumpster_dudes_seo_keywords.csv, row 42 town variant),High,Mentioned (related service link)
+Cross-link,whole house cleanout South Shore MA,service_keywords.csv (row 12),Low,Mentioned (related service link)
+Cross-link,junk removal pricing South Shore MA,Existing published post,High,Mentioned (related service link)
+Next Post Idea,appliance removal Hull MA,dumpster_dudes_seo_keywords.csv (row 53 - Very Low difficulty / Extremely High intent),Extremely High,No - future town-specific post
+Next Post Idea,appliance removal Cohasset MA,dumpster_dudes_seo_keywords.csv (row 54 - Very Low difficulty / Extremely High intent),Extremely High,No - future town-specific post
+Next Post Idea,refrigerator removal Hull MA,dumpster_dudes_seo_keywords.csv (row 55 - Very Low difficulty / Extremely High intent),Extremely High,No - future town-specific post
+Next Post Idea,washer dryer removal Hull MA,dumpster_dudes_seo_keywords.csv (row 56 - Very Low difficulty / High intent),High,No - future town-specific post
+Next Post Idea,furniture removal service South Shore MA,service_keywords.csv (row 31),Transactional,No - future post (next item in the Item Removal cluster)

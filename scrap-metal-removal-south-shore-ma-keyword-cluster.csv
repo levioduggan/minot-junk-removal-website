@@ -1,0 +1,20 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,scrap metal removal South Shore MA,service_keywords.csv (row 64 priority, "scrap metal removal"),Transactional,Yes
+Supporting,construction debris removal South Shore MA,service_keywords.csv (row 59),Transactional,No
+Supporting,renovation debris removal South Shore MA,service_keywords.csv (row 60),Transactional,No
+Supporting,appliance removal Hull MA,dumpster_dudes_seo_keywords.csv (row 53),Transactional,No
+Supporting,appliance removal Cohasset MA,dumpster_dudes_seo_keywords.csv (row 54),Transactional,No
+Supporting,refrigerator removal Hull MA,dumpster_dudes_seo_keywords.csv (row 55),Transactional,No
+Supporting,washer dryer removal Hull MA,dumpster_dudes_seo_keywords.csv (row 56),Transactional,No
+Supporting,recycling pickup service South Shore MA,service_keywords.csv (row 70),Transactional,No
+Long-tail,how much does scrap metal removal cost,New (generated),Informational,Yes
+Long-tail,what counts as scrap metal,New (generated),Informational,Yes
+Long-tail,can scrap metal go in a dumpster,New (generated),Informational,Yes
+Long-tail,does scrap metal have resale value,New (generated),Informational,Yes
+Long-tail,scrap metal pickup vs scrap yard South Shore MA,New (generated),Commercial investigation,Yes
+FAQ,is scrap metal removal the same as junk removal,New (generated),Informational,Yes
+FAQ,do you remove old refrigerators and AC units,New (generated),Informational,Yes
+Next Post Idea,appliance removal Hull MA,dumpster_dudes_seo_keywords.csv (row 53 — Very Low difficulty, Extremely High intent),Transactional,No
+Next Post Idea,refrigerator removal Hull MA,dumpster_dudes_seo_keywords.csv (row 55 — Very Low difficulty, Extremely High intent),Transactional,No
+Next Post Idea,construction debris removal South Shore MA,service_keywords.csv (row 59 — pairs well with this post's structural-steel/renovation angle),Transactional,No
+Next Post Idea,storm debris removal South Shore MA,service_keywords.csv (row 68 — seasonal angle, rusted/damaged metal fencing and equipment after a storm),Transactional,No

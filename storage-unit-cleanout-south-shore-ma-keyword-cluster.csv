@@ -1,0 +1,29 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,storage unit cleanout South Shore MA,service_keywords.csv (row 22 - "storage unit cleanout" / localized "storage unit cleanout South Shore MA"),Transactional,Yes
+Supporting,house cleanout service South Shore MA,service_keywords.csv (row 11),Transactional,Mentioned (related service)
+Supporting,estate cleanout service South Shore MA,service_keywords.csv (row 13),Transactional,Yes (internal link)
+Supporting,rental property cleanout South Shore MA,service_keywords.csv (row 19),Transactional,No - not a direct fit for this post's angle
+Supporting,move out cleanout service South Shore MA,service_keywords.csv (row 28),Transactional,Yes (internal link to moving cleanout post)
+Supporting,moving junk removal South Shore MA,service_keywords.csv (row 29),Transactional,Mentioned
+Supporting,dumpster rental South Shore MA,service_keywords.csv (row 71),Transactional,Yes (contrast section - why a dumpster doesn't work for this job)
+Supporting,dumpster rental for home cleanout South Shore MA,service_keywords.csv (row 86),Transactional,Mentioned (contrast)
+Long-tail,storage unit cleanout cost South Shore MA,New (generated),High,Yes (FAQ + cost section)
+Long-tail,abandoned storage unit cleanout MA,New (generated),High,Yes
+Long-tail,inherited storage unit cleanout MA,New (generated),High,Yes
+Long-tail,storage unit auction deadline Massachusetts,New (generated),Medium,Yes (lien law section)
+Long-tail,storage unit lien law Massachusetts,New (generated),Medium,Yes (lien law section + sources)
+Long-tail,storage unit cleanout Hingham MA,New (generated),Medium,Implied (areas served)
+Long-tail,storage unit cleanout Weymouth MA,New (generated),Medium,Implied (areas served)
+Question,how much does a storage unit cleanout cost,New (generated),High,Yes (FAQ)
+Question,what happens if you don't pay your storage unit,New (generated),High,Yes (FAQ)
+Question,can you rent a dumpster for a storage unit,New (generated),Medium,Yes (FAQ)
+Question,how long does a storage unit cleanout take,New (generated),Medium,Yes (FAQ)
+Question,what happens to an abandoned storage unit in Massachusetts,New (generated),Medium,Yes (FAQ)
+Cross-link,estate cleanout South Shore MA,Existing post (estate-cleanout-south-shore-ma.html),Extremely High,Linked
+Cross-link,moving cleanout South Shore MA,Existing post (moving-cleanout-south-shore-ma.html),High,Linked
+Cross-link,whole house cleanout South Shore MA,Existing post (whole-house-cleanout-south-shore-ma.html),High,Linked
+Cross-link,junk removal pricing South Shore MA,Existing post (junk-removal-pricing-south-shore-ma.html),High,Linked
+Next Post Idea,hoarder cleanout service South Shore MA,service_keywords.csv (row 30 - not yet used),Low-Medium,No - future post
+Next Post Idea,apartment cleanout service South Shore MA,service_keywords.csv (row 17 - not yet used),Low,No - future post
+Next Post Idea,condo cleanout service South Shore MA,service_keywords.csv (row 18 - not yet used),Low,No - future post
+Next Post Idea,foreclosure cleanout service South Shore MA,service_keywords.csv (row 21 - not yet used),Low-Medium,No - future post

@@ -1,0 +1,22 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,10 yard dumpster rental South Shore MA,service_keywords.csv (row 81),Transactional,Yes
+Primary,15 yard dumpster rental South Shore MA,service_keywords.csv (row 83),Transactional,Yes
+Primary,20 yard dumpster rental South Shore MA,service_keywords.csv (row 84),Transactional,Yes
+Primary,30 yard dumpster rental South Shore MA,service_keywords.csv (row 85),Transactional,Yes
+Supporting,dumpster rental South Shore MA,service_keywords.csv (row 71),Transactional,No
+Supporting,roll off dumpster rental South Shore MA,service_keywords.csv (row 74),Transactional,No
+Supporting,small dumpster rental South Shore MA,service_keywords.csv (row 75),Transactional,Yes
+Supporting,temporary dumpster rental South Shore MA,service_keywords.csv (row 76),Transactional,No
+Supporting,dumpster rental for home cleanout South Shore MA,service_keywords.csv (row 86),Transactional,Yes
+Supporting,dumpster rental for renovation South Shore MA,service_keywords.csv (row 91),Transactional,Yes
+Supporting,contractor dumpster rental South Shore MA,service_keywords.csv (row 94),Transactional,Yes
+Supporting,roofing dumpster rental South Shore MA,service_keywords.csv (row 95),Transactional,Yes
+Generated,what size dumpster do I need,New (generated),Informational,Yes
+Generated,15 yard vs 20 yard dumpster,New (generated),Informational,Yes
+Generated,how much does a dumpster rental cost by size,New (generated),Informational,Yes
+Generated,dumpster weight limit overage fee,New (generated),Informational,Yes
+Generated,do I need a permit for a dumpster in my driveway,New (generated),Informational,Yes
+Next Post Idea,12 yard dumpster rental South Shore MA,service_keywords.csv (row 82) - Low difficulty; niche size question ("is a 12-yard different from a 15?") makes a tight, fast-to-rank companion FAQ-style post,Transactional,No
+Next Post Idea,contractor dumpster rental South Shore MA,service_keywords.csv (row 94) - this post only touches contractors in passing; a dedicated contractor/renovation-crew angle (scheduling multiple swaps, job-site placement, debris type mix) is a strong standalone post,Transactional,No
+Next Post Idea,dumpster rental for construction debris South Shore MA,service_keywords.csv (row 93) - pairs with the weight-limit section here; a dedicated post could go deep on C&D debris bans and per-material disposal rules,Transactional,No
+Next Post Idea,same day dumpster rental South Shore MA,service_keywords.csv (row 77) - urgency/speed angle not covered in this sizing-focused post,Transactional,No

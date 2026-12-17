@@ -1,0 +1,91 @@
+﻿Priority,Keyword,Expected Difficulty,Intent,Best Page
+1,junk removal Hull MA,Very Low,Extremely High,Hull location
+2,junk removal Cohasset MA,Low,Extremely High,Cohasset location
+3,junk removal Norwell MA,Low,Extremely High,Norwell location
+4,junk removal Scituate MA,Low,Extremely High,Scituate location
+5,junk removal Hingham MA,Low–Medium,Extremely High,Hingham location
+6,junk removal Hanover MA,Low,Extremely High,Hanover location
+7,junk removal Pembroke MA,Low,Extremely High,Pembroke location
+8,junk removal Marshfield MA,Low,Extremely High,Marshfield location
+9,junk removal Duxbury MA,Low,Extremely High,Duxbury location
+10,junk removal Rockland MA,Low,Extremely High,Rockland location
+11,junk removal Abington MA,Low,High,Abington location
+12,junk removal Weymouth MA,Medium,Extremely High,Weymouth location
+13,junk removal Braintree MA,Medium,Extremely High,Braintree location
+14,junk removal Quincy MA,Medium,Extremely High,Quincy location
+15,junk removal South Shore MA,Medium,Extremely High,Homepage
+16,dumpster rental Hull MA,Low,Extremely High,Hull dumpster page
+17,dumpster rental Cohasset MA,Low,Extremely High,Cohasset dumpster page
+18,dumpster rental Norwell MA,Low,Extremely High,Norwell dumpster page
+19,dumpster rental Scituate MA,Low,Extremely High,Scituate dumpster page
+20,dumpster rental Hingham MA,Medium,Extremely High,Hingham dumpster page
+21,dumpster rental Hanover MA,Low–Medium,Extremely High,Hanover dumpster page
+22,dumpster rental Marshfield MA,Low–Medium,Extremely High,Marshfield dumpster page
+23,dumpster rental Pembroke MA,Low–Medium,Extremely High,Pembroke dumpster page
+24,dumpster rental Duxbury MA,Low–Medium,Extremely High,Duxbury dumpster page
+25,dumpster rental Rockland MA,Low,Extremely High,Rockland dumpster page
+26,dumpster rental Weymouth MA,Medium,Extremely High,Weymouth dumpster page
+27,dumpster rental South Shore MA,Medium,Extremely High,Dumpster service page
+28,residential dumpster rental Hull MA,Very Low,Extremely High,Hull dumpster page
+29,small dumpster rental Hull MA,Very Low,Extremely High,Dumpster sizes page
+30,roll off dumpster rental Hull MA,Very Low–Low,Extremely High,Dumpster page
+31,estate cleanout Hull MA,Very Low,Extremely High,Estate cleanout page
+32,estate cleanout Cohasset MA,Very Low,Extremely High,Cohasset/estate page
+33,estate cleanout Norwell MA,Very Low,Extremely High,Norwell/estate page
+34,estate cleanout Hingham MA,Low,Extremely High,Hingham/estate page
+35,estate cleanout Scituate MA,Very Low–Low,Extremely High,Scituate/estate page
+36,estate cleanout Marshfield MA,Very Low–Low,Extremely High,Marshfield/estate page
+37,estate cleanout Duxbury MA,Very Low–Low,Extremely High,Duxbury/estate page
+38,house cleanout Hull MA,Very Low,Extremely High,Cleanouts page
+39,house cleanout Cohasset MA,Very Low,Extremely High,Cleanouts page
+40,whole house cleanout South Shore MA,Low,Extremely High,Cleanouts page
+41,garage cleanout Hull MA,Very Low,High,Garage cleanout page
+42,garage cleanout Hingham MA,Very Low–Low,High,Garage page
+43,basement cleanout Hull MA,Very Low,High,Basement page
+44,basement cleanout Cohasset MA,Very Low,High,Basement page
+45,attic cleanout Hull MA,Very Low,High,Attic page
+46,furniture removal Hull MA,Very Low,Extremely High,Furniture page
+47,furniture removal Cohasset MA,Very Low,Extremely High,Furniture page
+48,furniture removal Hingham MA,Low,Extremely High,Furniture page
+49,couch removal Hull MA,Very Low,Extremely High,Furniture page
+50,couch removal Cohasset MA,Very Low,Extremely High,Furniture page
+51,mattress removal Hull MA,Very Low,Extremely High,Mattress page
+52,mattress disposal Hull MA,Very Low,High,Mattress page
+53,appliance removal Hull MA,Very Low,Extremely High,Appliance page
+54,appliance removal Cohasset MA,Very Low,Extremely High,Appliance page
+55,refrigerator removal Hull MA,Very Low,Extremely High,Appliance page
+56,washer dryer removal Hull MA,Very Low,High,Appliance page
+57,construction debris removal Hull MA,Very Low,Extremely High,Construction page
+58,construction debris removal Cohasset MA,Very Low,Extremely High,Construction page
+59,construction debris removal Hingham MA,Low,Extremely High,Construction page
+60,construction debris removal South Shore MA,Low–Medium,Extremely High,Construction page
+61,renovation debris removal Hull MA,Very Low,Extremely High,Construction page
+62,contractor debris removal South Shore MA,Low,Extremely High,Contractor page
+63,yard waste removal Hull MA,Very Low,High,Yard waste page
+64,brush removal Hull MA,Very Low,High,Yard waste page
+65,yard debris removal Cohasset MA,Very Low,High,Yard waste page
+66,shed removal Hull MA,Very Low,Extremely High,Shed removal page
+67,shed demolition Hull MA,Very Low,Extremely High,Shed page
+68,hot tub removal Hull MA,Very Low,Extremely High,Hot tub page
+69,hot tub removal South Shore MA,Low,Extremely High,Hot tub page
+70,swing set removal Hull MA,Very Low,High,Specialty removal page
+71,same day junk removal Hull MA,Very Low,Extremely High,Hull page
+72,same day junk removal South Shore MA,Low,Extremely High,Homepage
+73,affordable junk removal Hull MA,Very Low,Extremely High,Hull page
+74,affordable junk removal South Shore MA,Low,Extremely High,Homepage
+75,local junk removal Hull MA,Very Low,Extremely High,Hull page
+76,junk hauling Hull MA,Very Low,Extremely High,Hull page
+77,junk hauling South Shore MA,Low,High,Homepage
+78,junk pickup Hull MA,Very Low,Extremely High,Hull page
+79,bulky item pickup Hull MA,Very Low,High,Hull page
+80,unwanted furniture pickup Hull MA,Very Low,High,Furniture page
+81,junk removal near Hull MA,Very Low,Extremely High,Hull page
+82,property cleanout Hull MA,Very Low,Extremely High,Property cleanout
+83,property cleanout Cohasset MA,Very Low,Extremely High,Property cleanout
+84,rental property cleanout South Shore MA,Low,Extremely High,Landlord page
+85,apartment cleanout South Shore MA,Low,Extremely High,Apartment page
+86,eviction cleanout South Shore MA,Low,Extremely High,Property manager page
+87,foreclosure cleanout South Shore MA,Low,Extremely High,Property cleanout
+88,realtor cleanout service South Shore MA,Very Low,Extremely High,Realtor page
+89,property manager junk removal South Shore MA,Very Low–Low,Extremely High,Commercial page
+90,commercial junk removal South Shore MA,Low–Medium,Extremely High,Commercial page

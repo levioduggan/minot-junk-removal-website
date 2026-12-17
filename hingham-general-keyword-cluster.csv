@@ -1,0 +1,14 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Hingham MA,Existing CSV (row 5),Extremely High,Yes (junk-removal-hingham-ma.html)
+Primary,dumpster rental Hingham MA,Existing CSV (row 20),Extremely High,Yes (dumpster-rental-hingham-ma.html)
+Supporting,estate cleanout Hingham MA,Existing CSV (row 34),Extremely High,Mentioned
+Supporting,furniture removal Hingham MA,Existing CSV (row 48),Extremely High,Mentioned
+Supporting,construction debris removal Hingham MA,Existing CSV (row 59),Extremely High,Mentioned
+Long-tail,Hingham transfer station sticker,New (generated — verified real facility/fee),High,Yes
+Long-tail,Hingham transfer station hours,New (generated — verified),Medium,Yes (FAQ)
+Question,does Hingham have a transfer station,New (generated — verified via hingham-ma.gov),High,Yes (FAQ)
+Question,how much does junk removal cost in Hingham,New (generated),High,Yes (FAQ)
+Cross-link,garage cleanout Hingham MA,Published post,High,Linked (related guide)
+Cross-link,hazardous waste removal Hingham MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Hingham MA (dedicated post),Existing CSV (row 34),Extremely High,No - future post

@@ -1,0 +1,27 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,basement cleanout Cohasset MA,Existing CSV (row 44),High,Yes
+Supporting,basement cleanout Hull MA,Existing CSV (row 43),High,Yes (linked area)
+Supporting,house cleanout Cohasset MA,Existing CSV (row 39/derived),Extremely High,Yes
+Supporting,estate cleanout Cohasset MA,Existing CSV (row 32),Extremely High,Yes
+Supporting,junk removal Cohasset MA,Existing CSV (row 2),Extremely High,Yes
+Supporting,furniture removal Cohasset MA,Existing CSV (row 47),Extremely High,Yes
+Supporting,appliance removal Cohasset MA,Existing CSV (row 54),Extremely High,Yes
+Supporting,property cleanout Cohasset MA,Existing CSV (row 83),Extremely High,Yes
+Long-tail,basement cleanout cost Cohasset MA,New (generated),High,Yes (FAQ)
+Long-tail,basement junk removal Cohasset MA,New (generated),High,Yes
+Long-tail,flooded basement cleanout Cohasset MA,New (generated),Medium,Yes
+Long-tail,water damaged basement cleanout MA,New (generated),Medium,Yes
+Long-tail,same day basement cleanout South Shore MA,New (generated),High,Implied
+Long-tail,basement storage removal Cohasset MA,New (generated),Medium,Yes
+Long-tail,how much does a basement cleanout cost,New (generated),High,Yes (FAQ)
+Question,do you remove basement junk same day,New (generated),High,Yes (FAQ)
+Question,what happens to items after a cleanout,New (generated),Medium,Yes (FAQ)
+Question,do you handle basement mold or water damage,New (generated),Medium,Yes (FAQ)
+Cross-link,house cleanout Hull MA,Existing CSV (row 38),Extremely High,Linked via Services
+Cross-link,attic cleanout Hull MA,Existing CSV (row 45),High,Mentioned (related service)
+Cross-link,garage cleanout Hingham MA,Existing CSV (row 42),High,Mentioned (related service)
+Cross-link,property cleanout Hull MA,Existing CSV (row 82),Extremely High,Linked via Services
+Next Post Idea,estate cleanout Cohasset MA (dedicated post),New (generated),Extremely High,No - future post
+Next Post Idea,house cleanout Hingham MA,Existing CSV (derived),Extremely High,No - future post
+Next Post Idea,appliance removal Hull MA,Existing CSV (row 53),Extremely High,No - future post
+Next Post Idea,construction debris removal Cohasset MA,Existing CSV (row 58),Extremely High,No - future post

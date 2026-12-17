@@ -1,0 +1,23 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,where does your junk go South Shore MA,New (generated - user-specified topic),High,Yes
+Supporting,what happens to junk after removal,New (generated),Extremely High,Yes
+Supporting,junk removal recycling and donation South Shore MA,New (generated),High,Yes
+Supporting,recycling pickup service,service_keywords.csv (row 70),Low-Medium,Mentioned
+Supporting,cardboard removal service,service_keywords.csv (row 69),Low,Mentioned
+Long-tail,does junk removal actually recycle,New (generated),Medium,Yes
+Long-tail,where do junk removal companies donate items,New (generated),Medium,Yes
+Long-tail,Massachusetts junk disposal laws,New (generated),Medium,Yes
+Long-tail,transfer station Raynham MA,New (generated - real named partner),Medium,Yes
+Long-tail,does everything go to a landfill,New (generated),High,Yes (FAQ)
+Question,how do transfer stations work,New (generated),High,Yes (FAQ)
+Question,what items can be recycled during a cleanout,New (generated),Medium,Yes (FAQ)
+Question,what happens to donated furniture and clothing,New (generated),Medium,Yes (FAQ)
+Question,is it illegal to throw away a mattress in Massachusetts,New (generated),High,Yes (FAQ)
+Question,do you provide donation receipts,New (generated),Low,Yes (FAQ)
+Cross-link,basement cleanout Cohasset MA,Published post,High,Linked (related guide)
+Cross-link,garage cleanout Hingham MA,Published post,High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked (related guide)
+Cross-link,appliance removal Cohasset MA,Existing CSV (row 54),Extremely High,Mentioned (recycling fee tie-in)
+Next Post Idea,estate cleanout Cohasset MA (dedicated post),New (generated),Extremely High,No - future post
+Next Post Idea,5 signs it's time to call a junk removal service (placeholder card topic),blog.html placeholder,High,No - future post
+Next Post Idea,about the founders - who's actually behind Dumpster Dudes,New (generated from stories.md founding story),Medium,No - future post

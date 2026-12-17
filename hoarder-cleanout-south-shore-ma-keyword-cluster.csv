@@ -1,0 +1,19 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,hoarder cleanout service South Shore MA,service_keywords.csv (row 30: "hoarder cleanout service" / "hoarder cleanout service South Shore MA"),Transactional,Yes
+Supporting,house cleanout service South Shore MA,service_keywords.csv (row 11),Transactional,No
+Supporting,property cleanout service South Shore MA,service_keywords.csv (row 27),Transactional,No
+Supporting,estate cleanout South Shore MA,Already primary of estate-cleanout-south-shore-ma.html; referenced via internal link only,Informational,No
+Supporting,whole house cleanout South Shore MA,Already primary of whole-house-cleanout-south-shore-ma.html; referenced via internal link only,Informational,No
+Supporting,signs it's time to call a junk removal service,Already primary of signs-time-to-call-junk-removal-south-shore-ma.html; referenced via internal link only,Informational,No
+Long-tail,how much does a hoarder cleanout cost,New (generated),Informational,Yes
+Long-tail,hoarder cleanout process what to expect,New (generated),Informational,Yes
+Long-tail,difference between clutter and hoarding disorder,New (generated),Informational,Yes
+Long-tail,how long does a hoarder cleanout take,New (generated),Informational,Yes
+Long-tail,confidential hoarder cleanout South Shore,New (generated),Informational,Yes
+Long-tail,hoarding cleanout for elderly parent,New (generated),Informational,Yes
+Long-tail,finding hidden valuables during hoarder cleanout,New (generated),Informational,Yes
+Long-tail,is hoarding cleanup covered by insurance,New (generated),Informational,Yes
+Next Post Idea,storage unit cleanout South Shore MA,service_keywords.csv (row 22: "storage unit cleanout" — Low competition, unused as of this post),Transactional,No
+Next Post Idea,rental property cleanout South Shore MA,service_keywords.csv (row 19: "rental property cleanout" — Low competition, unused as of this post),Transactional,No
+Next Post Idea,foreclosure cleanout service South Shore MA,service_keywords.csv (row 21: "foreclosure cleanout service" — Low competition, unused as of this post),Transactional,No
+Next Post Idea,treadmill removal service South Shore MA,service_keywords.csv (row 48: "treadmill removal service" — Low competition, item-specific guide candidate),Transactional,No

@@ -1,0 +1,11 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Duxbury MA,Existing CSV (row 9),Extremely High,Yes (junk-removal-duxbury-ma.html)
+Primary,dumpster rental Duxbury MA,Existing CSV (row 24),Extremely High,Yes (dumpster-rental-duxbury-ma.html)
+Supporting,estate cleanout Duxbury MA,Existing CSV (row 37),Extremely High,Mentioned
+Long-tail,Duxbury transfer station permit cost,New (generated — verified real facility/fee),High,Yes
+Long-tail,Duxbury dump per item fees,New (generated — verified),High,Yes (worked-example math)
+Question,how much is the Duxbury transfer station permit,New (generated — verified),High,Yes (FAQ)
+Question,how much does junk removal cost in Duxbury,New (generated),High,Yes (FAQ)
+Cross-link,hazardous waste removal Duxbury MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Duxbury MA (dedicated post),Existing CSV (row 37),Extremely High,No - future post

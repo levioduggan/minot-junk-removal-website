@@ -1,0 +1,19 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,furniture removal service South Shore MA,service_keywords.csv (row 31),Transactional,Yes
+Primary,mattress removal service South Shore MA,service_keywords.csv (row 34),Transactional,Yes
+Supporting,couch removal service South Shore MA,service_keywords.csv (row 32),Transactional,Yes
+Supporting,sofa removal service South Shore MA,service_keywords.csv (row 33),Transactional,Yes
+Supporting,bed frame removal South Shore MA,service_keywords.csv (row 35),Transactional,Yes
+Supporting,dresser removal service South Shore MA,service_keywords.csv (row 36),Transactional,Yes
+Supporting,table and chair removal South Shore MA,service_keywords.csv (row 37),Transactional,Yes
+Supporting,how much does mattress removal cost,New (generated),Informational,Yes
+Supporting,how much does furniture removal cost,New (generated),Informational,Yes
+Supporting,can you put a mattress on the curb in Massachusetts,New (generated),Informational,Yes
+Supporting,Massachusetts mattress disposal ban,New (generated),Informational,Yes
+Supporting,donate furniture pickup South Shore MA,New (generated),Informational/Transactional,Yes
+Supporting,bulky item pickup limit South Shore MA,New (generated),Informational,Yes
+Supporting,box spring removal South Shore MA,New (generated),Transactional,Yes
+Next Post Idea,appliance removal service South Shore MA,service_keywords.csv (row 38),Transactional,No
+Next Post Idea,piano removal service South Shore MA,service_keywords.csv (row 49),Transactional,No
+Next Post Idea,exercise equipment removal / treadmill removal service South Shore MA,service_keywords.csv (rows 47-48),Transactional,No
+Next Post Idea,pool table removal service South Shore MA,service_keywords.csv (row 50),Transactional,No

@@ -1,0 +1,17 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,construction debris removal South Shore MA,service_keywords.csv (row 59),Transactional,Yes
+Primary,contractor debris removal South Shore MA,service_keywords.csv (row 61),Transactional,Yes
+Supporting,renovation debris removal South Shore MA,service_keywords.csv (row 60),Transactional,Yes
+Supporting,drywall removal service South Shore MA,service_keywords.csv (row 62),Transactional,Yes
+Supporting,wood debris removal South Shore MA,service_keywords.csv (row 63),Transactional,Yes
+Supporting,construction debris removal cost,New (generated),Informational,Yes
+Supporting,dumpster weight limit construction debris,New (generated),Informational,Yes
+Supporting,dumpster rental vs junk removal job site,New (generated),Informational,Yes
+Supporting,OSHA construction site housekeeping requirements,New (generated),Informational,Yes
+Supporting,MassDEP construction demolition waste ban,New (generated),Informational,Yes
+Supporting,what size dumpster for renovation,New (generated),Informational,Yes
+Supporting,contractor dumpster rental South Shore MA,New (generated),Transactional,No
+Next Post Idea,scrap metal removal South Shore MA,service_keywords.csv (row 64),Transactional,No
+Next Post Idea,above ground pool removal South Shore MA,service_keywords.csv (row 58),Transactional,No
+Next Post Idea,fence removal service South Shore MA,service_keywords.csv (row 55),Transactional,No
+Next Post Idea,playset removal service South Shore MA,service_keywords.csv (rows 56-57),Transactional,No

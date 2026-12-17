@@ -1,0 +1,27 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Hull MA,Existing CSV (row 1 — top priority in entire CSV),Extremely High,Yes
+Supporting,same day junk removal Hull MA,Existing CSV (row 71),Extremely High,Yes
+Supporting,affordable junk removal Hull MA,Existing CSV (row 73),Extremely High,Yes
+Supporting,local junk removal Hull MA,Existing CSV (row 75),Extremely High,Yes
+Supporting,junk hauling Hull MA,Existing CSV (row 76),Extremely High,Mentioned
+Supporting,junk pickup Hull MA,Existing CSV (row 78),Extremely High,Yes
+Supporting,bulky item pickup Hull MA,Existing CSV (row 79),High,Yes
+Supporting,junk removal near Hull MA,Existing CSV (row 81),Extremely High,Mentioned
+Supporting,property cleanout Hull MA,Existing CSV (row 82),Extremely High,Mentioned
+Long-tail,does Hull MA have a transfer station,New (generated — verified via South Shore Recycling Cooperative),High,Yes
+Long-tail,Hull MA trash disposal options,New (generated),Medium,Yes
+Long-tail,junk removal cost Hull MA,New (generated),High,Yes (FAQ)
+Long-tail,junk pickup narrow streets Hull MA,New (generated),Medium,Yes
+Long-tail,best junk removal price Hull MA,New (generated),Medium,Yes
+Question,how much does junk removal cost in Hull,New (generated),High,Yes (FAQ)
+Question,why doesn't Hull have a transfer station,New (generated),Medium,Yes (FAQ)
+Question,do you offer same day junk removal in Hull,New (generated),High,Yes (FAQ)
+Question,do you charge more for narrow Hull driveways,New (generated),Medium,Yes (FAQ)
+Cross-link,junk removal services South Shore MA,Published landing page,High,Linked
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked (related guide)
+Cross-link,where does your junk go South Shore MA,Published post,High,Linked (related guide)
+Cross-link,estate cleanout Hull MA,Existing CSV (row 31),Extremely High,Mentioned (related service)
+Cross-link,property cleanout Hull MA,Existing CSV (row 82),Extremely High,Mentioned (related service)
+Next Post Idea,estate cleanout Hull MA (dedicated post),Existing CSV (row 31),Extremely High,No - future post
+Next Post Idea,dumpster rental Hull MA (dedicated post),Existing CSV (row 16),Extremely High,No - future post
+Next Post Idea,appliance removal Hull MA,Existing CSV (row 54 pattern),Extremely High,No - future post

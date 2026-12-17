@@ -1,0 +1,19 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,dumpster rental South Shore MA,"service_keywords.csv (row 71, primary ""dumpster rental"") + dumpster_dudes_seo_keywords.csv (row 27, ""dumpster rental South Shore MA"", Medium difficulty, Extremely High intent)",Transactional/Extremely High,Yes
+Supporting,roll off dumpster rental South Shore MA,service_keywords.csv (row 74),Transactional,Yes (sizes section framing)
+Supporting,10 yard dumpster rental South Shore MA,service_keywords.csv (row 81),Transactional,Yes (sizes section)
+Supporting,15 yard dumpster rental South Shore MA,service_keywords.csv (row 83),Transactional,Yes (sizes section)
+Supporting,20 yard dumpster rental South Shore MA,service_keywords.csv (row 84),Transactional,Yes (sizes section)
+Supporting,30 yard dumpster rental South Shore MA,service_keywords.csv (row 85),Transactional,Yes (sizes section)
+Supporting,affordable dumpster rental South Shore MA,service_keywords.csv (row 78),Transactional,Yes (pricing section)
+Supporting,dumpster rental for construction debris South Shore MA,service_keywords.csv (row 93),Transactional,Yes (sizes/permits sections)
+Supporting,dumpster rental for home cleanout South Shore MA,service_keywords.csv (row 86),Transactional,Yes (dumpster vs. junk removal section)
+Long-tail/FAQ,how much does it cost to rent a dumpster in Massachusetts,New (generated),Informational,Yes (pricing + FAQ)
+Long-tail/FAQ,what size dumpster do I need for a cleanout,New (generated),Informational,Yes (sizes + FAQ)
+Long-tail/FAQ,do I need a permit for a dumpster in my driveway Massachusetts,New (generated),Informational,Yes (permits + FAQ)
+Long-tail/FAQ,how long can you keep a rented dumpster,New (generated),Informational,Yes (timeline + FAQ)
+Long-tail/FAQ,what can't you put in a rental dumpster,New (generated),Informational,Yes (whats-allowed + FAQ)
+Next Post Idea,same day dumpster rental South Shore MA,service_keywords.csv (row 77),Transactional,No - candidate for a future rush/urgent-delivery focused post
+Next Post Idea,dumpster rental for renovation South Shore MA,service_keywords.csv (row 91),Transactional,No - candidate for a renovation/remodeling-specific angle (contractor debris, multi-week rentals)
+Next Post Idea,commercial dumpster rental South Shore MA,service_keywords.csv (row 73),Transactional,No - candidate for a property-manager/contractor-facing commercial dumpster post (pairs with existing commercial-property-manager-junk-removal post)
+Next Post Idea,weekend dumpster rental South Shore MA,service_keywords.csv (row 80),Transactional,No - candidate for a short-term/weekend-project angle (DIY home project framing)

@@ -1,0 +1,17 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,fence removal service South Shore MA,service_keywords.csv (row 55, priority 55, "fence removal service"),Transactional,Yes
+Primary,playset removal service South Shore MA,service_keywords.csv (row 56, priority 56, "playset removal service"),Transactional,Yes
+Primary,swing set removal service South Shore MA,service_keywords.csv (row 57, priority 57, "swing set removal service"),Transactional,Yes
+Supporting,fence removal cost,New (generated) - informed by SERP research (College HUNKS, Angi),Informational,Yes
+Supporting,chain link fence removal South Shore MA,New (generated),Transactional,Yes
+Supporting,wood fence removal South Shore MA,New (generated),Transactional,Yes
+Supporting,how much does it cost to remove a swing set,New (generated) - informed by SERP research (LoadUp),Informational,Yes
+Supporting,playground removal service,New (generated),Transactional,Yes
+Supporting,old swing set removal,New (generated),Transactional,Yes
+Supporting,fence post removal concrete,New (generated),Informational,Yes
+Supporting,backyard playset removal near me,New (generated),Transactional,No
+Supporting,scrap metal removal South Shore MA,service_keywords.csv (row 64, priority 64, "scrap metal removal"),Transactional,No
+Next Post Idea,swing set removal Hull MA,dumpster_dudes_seo_keywords.csv (row 71, priority 70, "swing set removal Hull MA" - Very Low difficulty / High intent),Transactional,No
+Next Post Idea,above ground pool removal South Shore MA,service_keywords.csv (row 59, priority 58, "above ground pool removal"),Transactional,No
+Next Post Idea,scrap metal removal South Shore MA,service_keywords.csv (row 64, priority 64, "scrap metal removal"),Transactional,No
+Next Post Idea,wood debris removal South Shore MA,service_keywords.csv (row 63, priority 63, "wood debris removal"),Transactional,No

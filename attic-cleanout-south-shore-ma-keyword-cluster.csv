@@ -1,0 +1,24 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,attic cleanout service South Shore MA,service_keywords.csv (row 16),Transactional,Yes
+Supporting,attic cleanout Hull MA,dumpster_dudes_seo_keywords.csv (row 45),High,Yes (areas served + opening)
+Supporting,house cleanout service South Shore MA,service_keywords.csv (row 11),Transactional,Mentioned (related service)
+Supporting,basement cleanout service South Shore MA,service_keywords.csv (row 15),Transactional,Yes (cross-link)
+Supporting,garage cleanout service South Shore MA,service_keywords.csv (row 14),Transactional,Yes (cross-link)
+Supporting,whole house cleanout South Shore MA,dumpster_dudes_seo_keywords.csv (row 40),Extremely High,Yes (cross-link)
+Long-tail,attic cleanout cost South Shore MA,New (generated),High,Yes (quick answer + cost section)
+Long-tail,how to clean out an attic MA,New (generated),High,Yes
+Long-tail,attic insulation removal South Shore MA,New (generated),Medium,Yes (hazards section)
+Long-tail,vermiculite insulation removal Massachusetts,New (generated),Medium,Yes (hazards section)
+Long-tail,what not to store in an attic,New (generated),High,Yes (keep vs. toss section)
+Long-tail,attic access dumpster rental South Shore MA,New (generated),Medium,Yes (access-problem section)
+Question,how much does an attic cleanout cost,New (generated),High,Yes (FAQ)
+Question,is it safe to disturb old attic insulation,New (generated),Medium,Yes (FAQ)
+Question,do I need a dumpster for an attic cleanout,New (generated),Medium,Yes (FAQ)
+Question,how do you get items out through a small attic hatch,New (generated),Medium,Yes (FAQ)
+Cross-link,basement cleanout Cohasset MA,Existing CSV (row 44),High,Linked (attic vs. other cleanouts)
+Cross-link,garage cleanout Hingham MA,Existing CSV (row 42),High,Linked (attic vs. other cleanouts)
+Cross-link,hazardous waste removal South Shore MA,User-specified topic (existing post),Medium,Linked (hazards section)
+Next Post Idea,storage unit cleanout South Shore MA,service_keywords.csv (row 22),Transactional,No - future post
+Next Post Idea,apartment cleanout South Shore MA,dumpster_dudes_seo_keywords.csv (row 85),Extremely High,No - future post
+Next Post Idea,rental property cleanout South Shore MA,service_keywords.csv (row 19) / dumpster_dudes_seo_keywords.csv (row 84),Extremely High,No - future post
+Next Post Idea,condo cleanout service South Shore MA,service_keywords.csv (row 18),Transactional,No - future post

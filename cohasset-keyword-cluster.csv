@@ -1,0 +1,17 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,junk removal Cohasset MA,Existing CSV (row 2),Extremely High,Yes (junk-removal-cohasset-ma.html)
+Primary,dumpster rental Cohasset MA,Existing CSV (row 17),Extremely High,Yes (dumpster-rental-cohasset-ma.html)
+Supporting,house cleanout Cohasset MA,Existing CSV (row 39),Extremely High,Mentioned
+Supporting,furniture removal Cohasset MA,Existing CSV (row 47),Extremely High,Mentioned
+Supporting,appliance removal Cohasset MA,Existing CSV (row 54),Extremely High,Mentioned
+Supporting,construction debris removal Cohasset MA,Existing CSV (row 58),Extremely High,Mentioned (RTF doesn't accept asphalt/cement)
+Supporting,property cleanout Cohasset MA,Existing CSV (row 83),Extremely High,Mentioned
+Long-tail,Cohasset RTF permit,New (generated — verified real facility),High,Yes
+Long-tail,Cohasset transfer station hours,New (generated — verified),Medium,Yes (FAQ)
+Long-tail,Cohasset Pay-Per-Throw bags,New (generated — verified),Medium,Yes
+Question,does Cohasset have a transfer station,New (generated — verified via cohassetma.gov),High,Yes (FAQ)
+Question,how much does junk removal cost in Cohasset,New (generated),High,Yes (FAQ)
+Cross-link,basement cleanout Cohasset MA,Published post,High,Linked (related guide)
+Cross-link,hazardous waste removal Cohasset MA,Published post (this batch),High,Linked (related guide)
+Cross-link,junk removal pricing South Shore MA,Published post,High,Linked
+Next Post Idea,estate cleanout Cohasset MA (dedicated post),Existing CSV (row 32),Extremely High,No - future post

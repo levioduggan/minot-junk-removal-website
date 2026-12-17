@@ -1,0 +1,23 @@
+Role,Keyword,Source,Intent,Used In Post
+Primary,storm debris removal South Shore MA,service_keywords.csv (row 68),Transactional,Yes
+Primary,yard waste removal South Shore MA,service_keywords.csv (row 65),Transactional,Yes
+Supporting,brush removal service South Shore MA,service_keywords.csv (row 66),Transactional,Yes
+Supporting,tree debris removal South Shore MA,service_keywords.csv (row 67),Transactional,Yes
+Supporting,yard waste removal Hull MA,dumpster_dudes_seo_keywords.csv (row 63),High,Mentioned (service area)
+Supporting,brush removal Hull MA,dumpster_dudes_seo_keywords.csv (row 64),High,Mentioned (service area)
+Supporting,yard debris removal Cohasset MA,dumpster_dudes_seo_keywords.csv (row 65),High,Mentioned (service area)
+Long-tail,nor'easter cleanup South Shore MA,New (generated),High,Yes
+Long-tail,fallen tree removal South Shore MA,New (generated),High,Yes (FAQ)
+Long-tail,flooded basement debris removal MA,New (generated),Medium,Yes
+Long-tail,how much does storm debris removal cost,New (generated),High,Yes (FAQ)
+Long-tail,dumpster rental after a storm South Shore MA,New (generated),Medium,Yes
+Question,will my town pick up storm debris for free,New (generated),Medium,Yes (FAQ)
+Question,do you remove tree stumps and large branches,New (generated),Low-Medium,Yes (FAQ)
+Question,can you remove debris from a flooded basement,New (generated),Medium,Yes (FAQ)
+Cross-link,dumpster rental South Shore MA,service_keywords.csv (row 71),High,Linked via Services
+Cross-link,junk removal pricing South Shore MA,Existing post (junk-removal-pricing-south-shore-ma.html),Medium,Linked
+Cross-link,hazardous waste removal South Shore MA,Existing post (hazardous-waste-removal-south-shore-ma.html),Medium,Linked
+Next Post Idea,construction debris removal South Shore MA,service_keywords.csv (row 59) / dumpster_dudes_seo_keywords.csv (row 60),Extremely High,No - future post
+Next Post Idea,scrap metal removal South Shore MA,service_keywords.csv (row 64),Low-Medium,No - future post
+Next Post Idea,renovation debris removal South Shore MA,service_keywords.csv (row 60),Low-Medium,No - future post
+Next Post Idea,storm debris removal Hull MA (per-town version),Derived from dumpster_dudes_seo_keywords.csv per-town pattern,High,No - future post
